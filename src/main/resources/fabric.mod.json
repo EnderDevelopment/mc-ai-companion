@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "aihelper",
+  "version": "1.0.0",
+  "name": "AI Helper",
+  "description": "An offline AI assistant that answers your Minecraft questions in chat.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.aihelper.AiHelperMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
